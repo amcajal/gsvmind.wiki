@@ -1,6 +1,6 @@
 # Welcome to the gsvmind wiki!
 
-Chapters:
+Pages:
 
 1. Overview
 2. Project_Content
